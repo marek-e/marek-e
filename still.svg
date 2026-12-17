@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="264" height="140" viewBox="0 0 264 140" role="img" aria-labelledby="title">
+  <title id="title">marek-e · Paris · AI Tech Lead at Theodo. An ASCII factory sends releases down a conveyor.</title>
+  <style>
+    svg { background: #f6f8fa; color: #1f2328 }
+    text { font: 13.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: currentColor; white-space: pre }
+    .name { font-weight: bold }
+    .puff { fill: #704ea1 }
+    .release { fill: #ae431a }
+    @media (prefers-color-scheme: dark) {
+      svg { background: #151b23; color: #f0f6fc }
+      .puff { fill: #d3baff }
+      .release { fill: #ffba91 }
+    }
+  </style>
+  <defs><clipPath id="belt"><rect x="163" y="100" width="93" height="20"/></clipPath></defs>
+  <text class="puff" transform="translate(16 36)" style="animation-delay:-1.35s">()</text>
+  <text class="puff" transform="translate(32 16)" style="animation-delay:-3.75s">{}</text>
+  <text x="106" y="16"><tspan class="name">marek-e</tspan> · Paris</text>
+  <text x="106" y="36">AI Tech Lead</text>
+  <text x="106" y="56">Theodo</text>
+  <text x="16" y="56" textLength="16" lengthAdjust="spacingAndGlyphs">__</text>
+  <g xml:space="preserve">
+    <text x="8" y="76" textLength="152" lengthAdjust="spacingAndGlyphs">|  |   /|   /|   /|</text>
+    <text x="8" y="96" textLength="152" lengthAdjust="spacingAndGlyphs">|  |__/ |__/ |__/ |</text>
+    <text x="8" y="116" textLength="152" lengthAdjust="spacingAndGlyphs">| []  []  []  ___ |</text>
+    <text x="8" y="136" textLength="240" lengthAdjust="spacingAndGlyphs">|____________|___|==o==o==o==&gt;</text>
+  </g>
+  <g clip-path="url(#belt)">
+    <text class="release" y="116" transform="translate(168 0)" style="animation-delay:-5.25s">[v1]</text>
+    <text class="release" y="116" transform="translate(216 0)" style="animation-delay:-2.45s">[v2]</text>
+    <text class="release" y="116" transform="translate(0 0)" style="animation-delay:-8.05s">[v3]</text>
+  </g>
+</svg>
